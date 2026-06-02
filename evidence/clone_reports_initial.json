@@ -1,0 +1,174 @@
+{
+  "capturedAt": "2026-06-02T15:43:31.344Z",
+  "meta": {
+    "title": "Rl_Docusign",
+    "url": "http://13.207.185.159/send/home",
+    "visibleText": "Home\nAgreements\nTemplates\nReports\nAdmin\nJD\nWelcome back, John Doe\nStart\nSend with AI\nGet Signatures\nSign a Document\nTASKS (3)\n\t\t\n\nNeeds To Sign\nFrom: John Doe\n\t\nUntitled\n\t\n\n\nNeeds To Sign\nFrom: John Doe\n\t\nlknlk\n\t\n\n\nNeeds To Sign\nFrom: John Doe\n\t\nComplete with Docusign: IJIRT195729_PAPER.pdf\n\t\nAGREEMENT ACTIVITY\nsql\n5 hours ago\nCompleted\nlknlk\n7 hours ago\nSent\nComplete with Docusign: TCS-NQT-Paper-1 (1).pdf\n9 hours ago\nCompleted\nOVERVIEW\nWaiting for others\n41\nExpiring soon\n41\nCompleted\n4\nReady to upgrade?\n\nLet's find the perfect plan for you. View Plans\n\nNeed help getting started?\n\nGet help with basic questions. View Our Guide\n\nWant to participate in Docusign research studies such as surveys, interviews, and testing of new product ideas and features?\n\nJoin our Product Experience Research Panel\nSupport Home\nCommunity\nTrust Center\nEnglish (US)\n| Contact Us\n| Terms of Use\n| Privacy\n| Intellectual Property\nTrust\nCopyright © 2026 Docusign, Inc. All rights reserved",
+    "buttons": [
+      {
+        "tag": "a",
+        "text": "Home",
+        "href": "http://13.207.185.159/send/home",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Agreements",
+        "href": "http://13.207.185.159/send/documents",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Templates",
+        "href": "http://13.207.185.159/send/templates",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "JD",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Start",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Send with AI",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Get Signatures",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Sign a Document",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Untitled",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "lknlk",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Complete with Docusign: IJIRT195729_PAPER.pdf",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Waiting for others",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Expiring soon",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Completed",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "View Plans",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "View Our Guide",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Join our Product Experience Research Panel",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Support Home",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Community",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Trust Center",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "English (US)",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Terms of Use",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Privacy",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Intellectual Property",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Trust",
+        "href": "http://13.207.185.159/send/home#",
+        "disabled": false
+      }
+    ],
+    "inputs": []
+  },
+  "consoleMessages": [
+    {
+      "type": "warning",
+      "text": "The resource http://13.207.185.159/logos/ds-logo-default.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+    }
+  ],
+  "pageErrors": []
+}

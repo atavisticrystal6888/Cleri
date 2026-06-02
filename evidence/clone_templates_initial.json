@@ -1,0 +1,263 @@
+{
+  "capturedAt": "2026-06-02T15:43:28.901Z",
+  "meta": {
+    "title": "Rl_Docusign",
+    "url": "http://13.207.185.159/send/templates",
+    "visibleText": "Home\nAgreements\nTemplates\nReports\nAdmin\nJD\nCreate Template\nENVELOPE TEMPLATES\nMy Templates\nShared with Me\nFavorites\nShow More\nWorkflow Templates\nNEW\nTemplate Gallery\nNEW\nMy Templates\nSearch\nDate\nAdvanced search\nClear\n, column headers with buttons are sortable\n\t\nLast Change\n\t\nFavorites\n\t\nName\n\t\nOwner\n\tFolders\t\nCreated Date\n\t\nActions\n\n\n\t\n6/2/2026\n01:16:21 pm\n\t\n\t\n[Untitled]\n\tJohn Doe\t\t\n6/2/2026\n01:16:21 pm\n\t\nUse\n\n\n\t\n6/2/2026\n01:15:28 pm\n\t\n\t\n[Untitled]\n\tJohn Doe\t\t\n6/2/2026\n01:15:28 pm\n\t\nUse\n\n\n\t\n6/2/2026\n01:48:38 pm\n\t\n\t\nsaty\n\tJohn Doe\t\t\n6/2/2026\n12:30:47 pm\n\t\nUse\n\n\n\t\n6/2/2026\n12:32:56 pm\n\t\n\t\nBudget Tracker\n\tJohn Doe\t\t\n6/2/2026\n12:27:04 pm\n\t\nUse\n\n\n\t\n6/2/2026\n12:26:37 pm\n\t\n\t\n[Untitled]\n\tJohn Doe\t\t\n6/2/2026\n12:15:32 pm\n\t\nUse\n5 / Page\n10 / Page\n25 / Page\n50 / Page\nPage 1\nEnglish (US)\n| Contact Us\n| Terms of Use\n| Privacy\n| Intellectual Property\nTrust\nCopyright © 2026 Docusign, Inc. All rights reserved",
+    "buttons": [
+      {
+        "tag": "a",
+        "text": "Home",
+        "href": "http://13.207.185.159/send/home",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Agreements",
+        "href": "http://13.207.185.159/send/documents",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Templates",
+        "href": "http://13.207.185.159/send/templates",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "JD",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Create Template",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "ENVELOPE TEMPLATES",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "My Templates",
+        "href": "http://13.207.185.159/send/templates",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Shared with Me",
+        "href": "http://13.207.185.159/send/templates?view=shared-with-me",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Favorites",
+        "href": "http://13.207.185.159/send/templates?view=favorites",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "text": "Show More",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Workflow Templates",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Template Gallery",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Date",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Advanced search",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Clear",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Last Change",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Name",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Owner",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Created Date",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Use",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Use",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Use",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Use",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Use",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "English (US)",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "http://13.207.185.159/send/templates#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Terms of Use",
+        "href": "http://13.207.185.159/send/templates#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Privacy",
+        "href": "http://13.207.185.159/send/templates#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Intellectual Property",
+        "href": "http://13.207.185.159/send/templates#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Trust",
+        "href": "http://13.207.185.159/send/templates#",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": null,
+        "placeholder": "Search My Templates",
+        "value": "",
+        "ariaLabel": null
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": null,
+        "placeholder": null,
+        "value": "on",
+        "ariaLabel": "Select all rows"
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": null,
+        "placeholder": null,
+        "value": "on",
+        "ariaLabel": "Select row"
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": null,
+        "placeholder": null,
+        "value": "on",
+        "ariaLabel": "Select row"
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": null,
+        "placeholder": null,
+        "value": "on",
+        "ariaLabel": "Select row"
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": null,
+        "placeholder": null,
+        "value": "on",
+        "ariaLabel": "Select row"
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": null,
+        "placeholder": null,
+        "value": "on",
+        "ariaLabel": "Select row"
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "name": null,
+        "placeholder": null,
+        "value": "5",
+        "ariaLabel": null
+      }
+    ]
+  },
+  "consoleMessages": [
+    {
+      "type": "warning",
+      "text": "The resource http://13.207.185.159/logos/ds-logo-default.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+    }
+  ],
+  "pageErrors": []
+}

@@ -1,0 +1,239 @@
+{
+  "capturedAt": "2026-06-02T15:43:28.959Z",
+  "meta": {
+    "title": "Rl_Docusign",
+    "url": "http://13.207.185.159/send/documents",
+    "visibleText": "Home\nAgreements\nTemplates\nReports\nAdmin\nJD\nStart Now\nENVELOPES\nInbox\nSent\nCompleted\nAction Required\nShow More\nPowerForms\nNew navigation\nInbox\nShared Access\nDate\nStatus\nSender\nAdvanced search\nClear\n\tNAME\tSTATUS\tLAST CHANGE\n\t\n\n\t\n\nsql\n\nTo: John Doe\n\t\nCompleted\n\t\n6/2/2026\n09:12:09 pm\n\t\nDownload\n\n\n\t\n\nlknlk\n\nTo: oewpwc, John Doe\n\t\nWaiting for oewpwc\n\t\n6/2/2026\n08:27:11 pm\n\t\nResend\n\n\n\t\n\nComplete with Docusign: TCS-NQT-Paper-1 (1).pdf\n\nTo: John Doe\n\t\nCompleted\n\t\n6/2/2026\n08:25:06 pm\n\t\nDownload\nEnglish (US)\n| Contact Us\n| Terms of Use\n| Privacy\n| Intellectual Property\nTrust\nCopyright © 2026 Docusign, Inc. All rights reserved",
+    "buttons": [
+      {
+        "tag": "a",
+        "text": "Home",
+        "href": "http://13.207.185.159/send/home",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Agreements",
+        "href": "http://13.207.185.159/send/documents",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Templates",
+        "href": "http://13.207.185.159/send/templates",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "JD",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Start Now",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "ENVELOPES",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Inbox",
+        "href": "http://13.207.185.159/send/documents?view=inbox",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Sent",
+        "href": "http://13.207.185.159/send/documents?view=sent",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Completed",
+        "href": "http://13.207.185.159/send/documents?view=completed",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Action Required",
+        "href": "http://13.207.185.159/send/documents?view=action-required",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "text": "Show More",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Shared Access",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Date",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Status",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Sender",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Advanced search",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Clear",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "sql",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Download",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "lknlk",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Waiting for oewpwc",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Resend",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Complete with Docusign: TCS-NQT-Paper-1 (1).pdf",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "Download",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "English (US)",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "http://13.207.185.159/send/documents#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Terms of Use",
+        "href": "http://13.207.185.159/send/documents#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Privacy",
+        "href": "http://13.207.185.159/send/documents#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Intellectual Property",
+        "href": "http://13.207.185.159/send/documents#",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Trust",
+        "href": "http://13.207.185.159/send/documents#",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "name": null,
+        "placeholder": "Search Inbox and Folders",
+        "value": "",
+        "ariaLabel": null
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": null,
+        "placeholder": null,
+        "value": "on",
+        "ariaLabel": null
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": null,
+        "placeholder": null,
+        "value": "on",
+        "ariaLabel": null
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": null,
+        "placeholder": null,
+        "value": "on",
+        "ariaLabel": null
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "name": null,
+        "placeholder": null,
+        "value": "on",
+        "ariaLabel": null
+      }
+    ]
+  },
+  "consoleMessages": [
+    {
+      "type": "warning",
+      "text": "The resource http://13.207.185.159/logos/ds-logo-default.svg was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+    }
+  ],
+  "pageErrors": []
+}

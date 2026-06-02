@@ -1,0 +1,24 @@
+{
+  "name": "cleri",
+  "version": "1.0.0",
+  "description": "This repository packages the Scaler AI Labs DocuSign-clone QA assignment materials and the execution artifacts prepared for running the work in VS Code or Codex.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atavisticrystal6888/Cleri.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/atavisticrystal6888/Cleri/issues"
+  },
+  "homepage": "https://github.com/atavisticrystal6888/Cleri#readme",
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}

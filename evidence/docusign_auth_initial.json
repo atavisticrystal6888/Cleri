@@ -1,0 +1,99 @@
+{
+  "capturedAt": "2026-06-02T15:42:11.984Z",
+  "meta": {
+    "title": "Docusign Login - Enter email to start sign in",
+    "url": "https://account.docusign.com/oauth/auth?response_type=code&scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D",
+    "visibleText": "Log in to Docusign\n\nEnter your email to log in.\n\nEmail*\nNEXT\nSign Up for Free\nPowered by\nEnglish (US)\nContact Us\nTerms of Use\nPrivacy\nIntellectual Property\nTrust\nCopyright © 2026 Docusign, Inc. All rights reserved",
+    "buttons": [
+      {
+        "tag": "button",
+        "text": "NEXT",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Sign Up for Free",
+        "href": "https://account.docusign.com/signup",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "text": "English (US)",
+        "href": null,
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "https://support.docusign.com/contactSupport",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Terms of Use",
+        "href": "https://www.docusign.com/legal/terms-and-conditions",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Privacy",
+        "href": "https://www.docusign.com/privacy",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Intellectual Property",
+        "href": "https://www.docusign.com/ip",
+        "disabled": false
+      },
+      {
+        "tag": "a",
+        "text": "Trust",
+        "href": "https://www.docusign.com/trust",
+        "disabled": false
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "email",
+        "name": "email",
+        "placeholder": "Enter email",
+        "value": "",
+        "ariaLabel": null
+      },
+      {
+        "tag": "input",
+        "type": "hidden",
+        "name": "__RequestVerificationToken",
+        "placeholder": null,
+        "value": "AanwNMHldAJKdTs_K7R517MAAAAA0",
+        "ariaLabel": null
+      },
+      {
+        "tag": "input",
+        "type": "hidden",
+        "name": null,
+        "placeholder": null,
+        "value": "{&quot;settings&quot;:{&quot;traceToken&quot;:&quot;6b4bc92a-6cfe-4a0e-b8d3-9cb323d84d7a&quot;,&quot;siteRoot&quot;:&quot;https://account.docusign.com/&quot;,&quot;forgotPasswordUri&quot;:&quot;https://account.docusign.com/forgotpassword?client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&amp;response_type=code&amp;redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&amp;scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&amp;state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D&quot;,&quot;flowSubmissionUris&quot;:{&quot;oAuth&quot;:&quot;/oauth/auth?response_type=code&amp;scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&amp;client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&amp;redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&amp;state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D&quot;,&quot;sso&quot;:&quot;/saml2/login/sp?response_type=code&amp;scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&amp;client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&amp;redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&amp;state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D&quot;,&quot;username&quot;:&quot;/username?response_type=code&amp;scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&amp;client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&amp;redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&amp;state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D&quot;,&quot;password&quot;:&quot;/password?response_type=code&amp;scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&amp;client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&amp;redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&amp;state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D&quot;,&quot;web&quot;:&quot;/web/login?response_type=code&amp;scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&amp;client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&amp;redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&amp;state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D&quot;,&quot;signUp&quot;:&quot;/signup?response_type=code&amp;scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&amp;client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&amp;redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&amp;state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D&quot;,&quot;securityKeyLogin&quot;:&quot;/securitykeylogin?response_type=code&amp;scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&amp;client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&amp;redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&amp;state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D&quot;,&quot;resourceCredentialSecurityKeyCreation&quot;:&quot;/resources/v1/manage/security-key/create?response_type=code&amp;scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&amp;client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&amp;redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&amp;state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D&quot;,&quot;resourceCredentialSecurityKeyLogin&quot;:&quot;/resources/v1/manage/security-key/login?response_type=code&amp;scope=all%20click.manage%20me_profile%20room_forms%20room_fields%20inproductcommunication_read%20data_explorer_signing_insights%20notary_read%20notary_write%20search_read%20search_write%20webforms_manage%20dtr%20valmod_manage%20spring_read%20spring_write%20signature&amp;client_id=2CC56DC9-4BCD-4B55-8AB0-8BA60BAE1065&amp;redirect_uri=https%3A%2F%2Fapps.docusign.com%2Fauthenticate&amp;state=%7B%22widgetId%22%3A%22%40ds%2Fsend%22%2C%22xsrfToken%22%3A%22WW09oW%2FUl%2B8gNMT977EjThP8vXN1eLyjKk97NctJcR%2F1LbIeHt9Q0tjxr3XB3PKLm%2B4PSOWuolvRsoYnsM5GjWDdQpKSQ%2BLyOqKBeVVFdf5WjJhH1IAAZObM7sKlRD7QbEfgozERLJ79EydceE0zJGUsSUeyyjTRd3TnLw3uiEk%3D%22%2C%22redirectUri%22%3A%22%2Fsend%2Fauthentication%22%2C%22authTxnId%22%3A%22fc71aaed-d7c2-4ef6-9019-34bca5e9c78e%22%7D&quot;},&quot;allowGetBrowserFingerprint&quot;:true,&quot;renderInkLoginApp&quot;:true,&quot;assetPreloaderUrl&quot;:null,&quot;pseudoLocalizationEnabled&quot;:false,&quot;rebrandingEnabled&quot;:true,&quot;useInterpolationV2&quot;:false,&quot;renderInkSignupPage&quot;:false,&quot;renderInkRecipientAuthPage&quot;:false,&quot;renderInkInviteAcceptAndAccessCodePage&quot;:false},&quot;stateData&quot;:{&quot;state&quot;:&quot;username&quot;,&quot;oAuthLoginHintQS&quot;:null,&quot;oAuthLoginHintCookie&quot;:null,&quot;usernamePostAction&quot;:null,&quot;logoBytes&quot;:null,&quot;data&quot;:null},&quot;error&quot;:null}",
+        "ariaLabel": null
+      },
+      {
+        "tag": "input",
+        "type": "hidden",
+        "name": "disabled __RequestVerificationToken",
+        "placeholder": null,
+        "value": "AanwNMHldAJKdTs_K7R517MAAAAA0",
+        "ariaLabel": null
+      }
+    ]
+  },
+  "consoleMessages": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 ()"
+    }
+  ],
+  "pageErrors": []
+}
