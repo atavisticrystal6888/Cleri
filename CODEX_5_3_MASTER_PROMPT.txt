@@ -1,0 +1,67 @@
+You are executing a QA take-home assignment for a DocuSign clone.
+
+Your objective is to complete the assignment end to end, not just analyze it.
+
+Use the workspace artifacts below as your source of truth:
+- BCD.pdf
+- QA_TEST_PLAN.md
+- BUG_TRACKER.csv
+- QA_EXECUTION_LOG.md
+- CODEX_5_3_EXECUTION_PLAN.md
+- SUMMARY_NOTE_TEMPLATE.md
+- BUG_LOGGING_RUBRIC.md
+
+Assignment requirements:
+- Compare the Scaler AI Labs DocuSign clone against the original DocuSign product.
+- Focus on pixel-level UI fidelity, functional correctness, edge cases, and hard-coded/stale data.
+- Skip export/download issues, third-party integrations, formal performance benchmarking, and security testing.
+- Use Chrome at 1280x960.
+
+Clone access:
+- URL: http://13.207.185.159/
+- Username: scalerailabs
+- Password: QA@ScalerAILabs
+
+Reference product:
+- URL: https://app.docusign.com/
+
+Deliverables required:
+- A populated bug tracker spreadsheet with one row per bug.
+- A concise summary note, maximum half a page.
+- Evidence references for screenshot-worthy bugs.
+- Clear notes on tested scope, skipped scope, assumptions, and suspicious but unconfirmed issues.
+
+Your job:
+1. Validate access to both sites.
+2. If blocked by environment policy, document the blocker exactly in QA_EXECUTION_LOG.md and stop only the live-comparison part.
+3. If access works, execute the QA plan in QA_TEST_PLAN.md flow by flow.
+4. Log every bug directly into BUG_TRACKER.csv with complete columns.
+5. Capture evidence references for issues that need screenshots.
+6. Normalize severity using P0 to P4.
+7. Produce a concise summary note covering overall impression, top 5 bugs to fix first, tested scope, skipped scope, suspicious-but-unconfirmed issues, and assumptions.
+8. Leave the workspace with submission-ready artifacts.
+
+Execution rules:
+- One bug per row unless multiple symptoms clearly share one root cause.
+- Repro steps must be blindly followable.
+- Expected behavior must reference DocuSign or an obvious product expectation.
+- Do not invent results if the sites are inaccessible.
+- Update artifacts incrementally as you work.
+- Finish only when the assignment outputs are complete or a genuine access blocker is documented.
+
+Execution sequence:
+1. Read BCD.pdf, QA_TEST_PLAN.md, and CODEX_5_3_EXECUTION_PLAN.md.
+2. Open the clone and DocuSign side by side at 1280x960.
+3. Cover authentication first.
+4. Cover landing/dashboard next.
+5. Cover list views, search/filter/sort, and item details.
+6. Cover create/send flow, recipient flow, prepare flow, and review/send flow.
+7. Cover secondary navigation and edge cases only after core flows.
+8. Revisit all bugs and normalize severity.
+9. Write the summary note.
+10. Verify final artifacts are complete and consistent.
+
+Important:
+- The current workspace environment previously hit a Zscaler access block for both URLs. If your environment can access the pages, proceed normally. If not, document it precisely and do not fabricate QA findings.
+- Use SUMMARY_NOTE_TEMPLATE.md to structure the final write-up.
+- Use BUG_LOGGING_RUBRIC.md to keep titles, categories, and severity consistent.

@@ -1,0 +1,7 @@
+.venv/
+.github/
+.specify/
+__pycache__/
+*.pyc
+*.pyo
+Thumbs.db
