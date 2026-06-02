@@ -1,0 +1,36 @@
+QA Summary Note
+
+Overall Impression
+The clone is functional enough to navigate core areas, but it is materially below DocuSign in authentication fidelity, input validation, and completeness of user-facing actions. The most serious issue is that a malformed recipient email can be sent as a live envelope. Other visible gaps include an auth bypass into the home screen, a non-working logout action, an inert primary CTA, and dummy seeded data that reduces client realism.
+
+Top 5 Bugs To Fix First
+1. BUG-006: The app accepts a malformed recipient email and still sends a live envelope. This breaks the core send journey and creates unusable outbound agreements.
+2. BUG-001: Browser auth bypasses any in-app sign-in screen and opens an authenticated home state immediately.
+3. BUG-004: Log Out does not end the session, leaving the user stuck in an authenticated state.
+4. BUG-003: Send with AI is exposed as a primary dashboard action but does nothing when clicked.
+5. BUG-007: The Templates Name sort control implies list sorting but does not reorder results.
+
+What I Tested
+- Authentication behavior for the clone and public DocuSign auth baseline
+- Home/dashboard widgets and primary CTAs
+- Agreements list, search, and row-detail navigation
+- Templates list and sorting behavior
+- Create, upload, prepare, and send flow using BCD.pdf
+- Profile menu navigation and logout behavior
+
+What I Deliberately Skipped
+- Export and download functionality
+- Third-party integrations
+- Formal performance benchmarking
+- Security or penetration testing
+- Full post-login DocuSign side-by-side comparison, because no usable DocuSign account/session was available in this workspace
+
+Suspicious But Not Confirmed
+- Some secondary links and support surfaces appear to be placeholder or inactive.
+- Some counters appear shared or static rather than user-specific.
+
+Assumptions
+- DocuSign public auth flow was used as the baseline where available.
+- Testing was performed in Chrome on Windows at 1280x960.
+- Severity was assigned based on user impact and core-flow criticality.
+- The provided clone credentials were intended to represent the supported way to access the clone, even though they currently map to browser basic auth rather than an in-app sign-in flow.
